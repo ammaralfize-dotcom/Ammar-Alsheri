@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Tajawal", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-[#001233] text-[#f0f4f8] antialiased selection:bg-[#334155] selection:text-white;
+    direction: rtl;
+  }
+}
+
+.glass-card {
+  @apply bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl;
+}
+
+.button-primary {
+  @apply bg-[#00509d] hover:bg-[#003f88] text-white px-6 py-3 rounded-xl font-bold transition-all shadow-lg hover:shadow-[#00509d]/20 hover:-translate-y-0.5;
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-linear-to-r from-blue-400 to-indigo-300;
+}
